@@ -46,16 +46,13 @@
           <li class="topnav__item"><a class="topnav__link" href="catalog.html">Каталог</a></li>
           <li class="topnav__item"><a class="topnav__link" href="order.html">Заявка</a></li>
           <li class="topnav__item"><a class="topnav__link" href="contacts.html">Контакты</a></li>
-          <li class="topnav__item"><a class="topnav__link" href="#features">Доставка</a></li>
-          <li class="topnav__item"><a class="topnav__link" href="#reviews">Отзывы</a></li>
-          <li class="topnav__item"><a class="topnav__link" href="#about">О магазине</a></li>
         </ul>
       </nav>
 
-      <a class="cart-link" href="order.html" aria-label="Корзина, товаров: 0">
+      <button class="cart-link" type="button" data-open-cart aria-haspopup="dialog" aria-controls="cart-panel" aria-expanded="false" aria-label="Корзина, товаров: 0">
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
         <span class="cart-link__count" data-cart-count>0</span>
-      </a>
+      </button>
     </div>
   </header>
 
@@ -407,17 +404,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Проверка JavaScript (занятие №15) -->
-    <section class="section section--paper" aria-labelledby="js-check-title">
-      <div class="container">
-        <div class="js-check" id="js-check">
-          <h2 id="js-check-title">Проверка JavaScript</h2>
-          <p class="js-message" aria-live="polite">JavaScript пока не выполнился. Если вы видите этот текст, включите JavaScript в браузере.</p>
-          <pre class="product-output" aria-label="Результат работы функций над объектом товара"></pre>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- Подвал (аналог footer contact) -->
@@ -536,6 +522,25 @@
   </dialog>
 
   <p class="success-message" id="success-message" role="status" hidden>Спасибо! Заявка принята, мы перезвоним в течение часа.</p>
+
+  <!-- Корзина -->
+  <dialog class="cart-panel" id="cart-panel" aria-labelledby="cart-panel-title">
+    <header class="cart-panel__head">
+      <h2 class="cart-panel__title" id="cart-panel-title">Корзина</h2>
+      <button class="cart-panel__close" type="button" data-close-cart aria-label="Закрыть корзину">×</button>
+    </header>
+    <div class="cart-panel__body">
+      <p class="cart-empty" id="cart-empty">Корзина пуста — добавьте товары из каталога.</p>
+      <ul class="cart-items" id="cart-items" aria-label="Товары в корзине"></ul>
+    </div>
+    <footer class="cart-panel__foot" id="cart-foot" hidden>
+      <p class="cart-total">Итого: <strong id="cart-total">0 руб.</strong></p>
+      <div class="cart-panel__actions">
+        <button class="button button--secondary" type="button" data-clear-cart>Очистить</button>
+        <a class="button button--primary" href="order.html" data-checkout>Оформить заявку</a>
+      </div>
+    </footer>
+  </dialog>
 
   <button class="back-to-top" type="button" data-back-to-top aria-label="Наверх">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
