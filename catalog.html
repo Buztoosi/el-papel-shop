@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог канцтоваров El Papel: ручки, карандаши, текстовыделители, блокноты, бумага A4, папки, ножницы и степлеры с ценами и фото.">
+  <meta name="theme-color" content="#A76C11">
+  <title>Каталог товаров — El Papel</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700&family=Ysabeau+Office:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <div class="ribbon">
+    <div class="container ribbon__inner">
+      <span>Доставка по Москве от <strong>2000&nbsp;руб.</strong> — бесплатно</span>
+      <span>Самовывоз через <strong>30 минут</strong></span>
+      <span>Более <strong>3000 позиций</strong> на складе</span>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="index.html">El&nbsp;Papel</a>
+
+      <button class="topnav__toggle" type="button"
+              aria-expanded="false" aria-controls="primary-menu" aria-label="Открыть меню">
+        <span class="topnav__toggle-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="topnav" id="primary-menu" aria-label="Основная навигация">
+        <ul class="topnav__list">
+          <li class="topnav__item"><a class="topnav__link" href="index.html">Главная</a></li>
+          <li class="topnav__item"><a class="topnav__link topnav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="order.html">Заявка</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="contacts.html">Контакты</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="index.html#features">Доставка</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="index.html#reviews">Отзывы</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="index.html#about">О магазине</a></li>
+        </ul>
+      </nav>
+
+      <a class="cart-link" href="order.html" aria-label="Корзина, товаров: 0">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+        <span class="cart-link__count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Заголовочная часть каталога (аналог slb-vhead--menu) -->
+    <section class="vhead" aria-labelledby="catalog-title">
+      <div class="container">
+        <p class="overview__eyebrow">Каталог · все товары на складе в Москве</p>
+        <h1 id="catalog-title">Каталог El Papel в Москве</h1>
+
+        <nav class="trail" aria-label="Вы здесь">
+          <ol class="trail__list">
+            <li class="trail__item"><a class="trail__link" href="index.html">Главная</a></li>
+            <li class="trail__item"><span class="trail__current" aria-current="page">Каталог</span></li>
+          </ol>
+        </nav>
+
+        <ul class="overview__meta">
+          <li>Москва, ул. Канцелярская, д.&nbsp;8</li>
+          <li>Канцелярский магазин</li>
+          <li class="rating"><span class="rating__star" aria-hidden="true">★</span> 4.8 <span class="rating__count">(214 отзывов)</span></li>
+        </ul>
+
+        <p class="hours-line"><strong>Часы работы:</strong> Пн–Пт 9:00–20:00; Сб 10:00–18:00; Вс — выходной</p>
+
+        <div class="overview__actions">
+          <a class="button button--primary" href="order.html">Оформить заявку</a>
+          <a class="button button--secondary" href="tel:+74953201515">Позвонить</a>
+          <a class="button button--deep" href="index.html">Страница магазина</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <!-- Знакомство с каталогом -->
+      <section class="section" aria-labelledby="catalog-intro-title" style="padding-top:1rem">
+        <h2 id="catalog-intro-title" class="visually-hidden">Знакомство с каталогом</h2>
+        <p>
+          Каталог El Papel — это письменные принадлежности, бумага, папки и офисные
+          инструменты, которые мы держим на складе в Москве. Каждый товар сфотографирован
+          и имеет актуальную цену: то, что вы видите на карточке, совпадает с тем,
+          что привозит курьер.
+        </p>
+        <p>
+          Для офисов действует оптовая цена при заказе от 10 штук одного товара,
+          а недостающие позиции докладываем на склад в течение двух дней.
+        </p>
+      </section>
+
+      <!-- Каталог в цифрах (аналог menu-status) -->
+      <section class="menu-status" aria-labelledby="status-title">
+        <h2 id="status-title" class="visually-hidden">Каталог в цифрах</h2>
+        <ul class="dotted-list">
+          <li><strong>4</strong> раздела</li>
+          <li><strong>8</strong> товаров</li>
+          <li>цены на <strong>все</strong> позиции</li>
+          <li>валюта — <strong>рубли</strong></li>
+          <li>фото у <strong>каждого</strong> товара</li>
+        </ul>
+        <p class="menu-status__note">Наличие обновляется каждое утро перед открытием магазина.</p>
+      </section>
+
+      <!-- Навигация по разделам (аналог slb-mcats) -->
+      <nav class="mcats" aria-label="Разделы каталога">
+        <ul class="mcats__list">
+          <li><a class="mcats__link" href="#writing">Письменные <sup>3</sup></a></li>
+          <li><a class="mcats__link" href="#paper">Бумажная продукция <sup>2</sup></a></li>
+          <li><a class="mcats__link" href="#organizers">Папки и органайзеры <sup>1</sup></a></li>
+          <li><a class="mcats__link" href="#tools">Инструменты <sup>2</sup></a></li>
+        </ul>
+      </nav>
+
+      <!-- Поиск по каталогу -->
+      <section class="search-form" aria-labelledby="search-title">
+        <h2 id="search-title">Найдите товар или бренд</h2>
+        <p class="section__lead">Введите название, например «ручка» или «бумага», — покажем подходящие карточки.</p>
+        <form class="search-form__row" role="search" id="catalog-search-form" action="#" method="get">
+          <label class="visually-hidden" for="catalog-search">Поиск по каталогу</label>
+          <input type="search" id="catalog-search" name="q" placeholder="Например: ручка, папка, степлер…"
+                 autocomplete="off" aria-describedby="search-hint">
+          <button class="button button--primary" type="submit">Найти</button>
+        </form>
+        <p class="menu-status__note" id="search-hint">Поиск идёт по названиям и описаниям товаров этого каталога.</p>
+      </section>
+
+      <!-- Фильтры -->
+      <section class="search-form" aria-labelledby="filters-title">
+        <h2 id="filters-title">Фильтры</h2>
+        <form class="filters-form" id="catalog-filters" action="#" method="get">
+          <div class="form-field">
+            <label for="filter-price-from">Цена от</label>
+            <input type="number" id="filter-price-from" name="price-from" min="0" placeholder="0" inputmode="numeric">
+          </div>
+          <div class="form-field">
+            <label for="filter-price-to">Цена до</label>
+            <input type="number" id="filter-price-to" name="price-to" min="0" placeholder="5000" inputmode="numeric">
+          </div>
+          <fieldset class="form-field">
+            <legend>Категории</legend>
+            <label><input type="checkbox" name="cat" value="writing" checked> Письменные принадлежности</label>
+            <label><input type="checkbox" name="cat" value="paper" checked> Бумажная продукция</label>
+            <label><input type="checkbox" name="cat" value="organizers" checked> Папки и органайзеры</label>
+            <label><input type="checkbox" name="cat" value="tools" checked> Инструменты</label>
+          </fieldset>
+          <div class="form-actions">
+            <button class="button button--primary" type="submit">Применить</button>
+            <button class="button button--secondary" type="reset" id="filters-reset">Сбросить</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Блок «ничего не найдено» (аналог slb-none) -->
+      <section class="none-found" id="none-found" hidden aria-labelledby="none-found-title">
+        <h2 id="none-found-title">Такого товара в каталоге нет</h2>
+        <p>
+          Названия, описания и разделы были проверены. Попробуйте более короткий
+          запрос — например, «ручка» вместо «шариковая ручка синяя».
+        </p>
+        <button class="button button--primary" type="button" id="show-all-items">Показать все товары снова</button>
+      </section>
+
+      <!-- Раздел: письменные принадлежности -->
+      <section class="cat-section" id="writing" data-category="writing" aria-labelledby="writing-title">
+        <h2 class="cat-section__title" id="writing-title">Письменные принадлежности <span class="cat-section__count">3 товара</span></h2>
+
+        <ul class="item-grid">
+
+          <li class="dish" data-price="180" data-category="writing">
+            <div class="dish__media">
+              <span class="badge badge--hit">Хит</span>
+              <img src="images/products/gelios-480.jpg"
+                   srcset="images/products/gelios-480.jpg 480w, images/products/gelios-640.jpg 640w, images/products/gelios-960.jpg 960w"
+                   sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                   width="480" height="360"
+                   alt="Набор из десяти синих шариковых ручек «Гелиос»" loading="lazy">
+            </div>
+            <div class="dish__body">
+              <h3 class="dish__name">Шариковая ручка «Гелиос» синяя</h3>
+              <p class="dish__desc">Тонкая линия 0.5&nbsp;мм, резиновый грип, пишущий узел на 1200&nbsp;м.</p>
+              <p class="dish__size">упаковка 10&nbsp;шт</p>
+              <p class="dish__rating">★ 4.7 · 308 отзывов</p>
+              <div class="dish__price-row"><p class="dish__price">180&nbsp;руб.</p></div>
+              <div class="dish__actions">
+                <button class="button button--primary" type="button" data-add-product="Ручка «Гелиос» синяя" data-price="180">В корзину</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="dish" data-price="272" data-category="writing">
+            <div class="dish__media">
+              <span class="badge badge--discount">Скидка 15%</span>
+              <img src="images/products/sonet-480.jpg"
+                   srcset="images/products/sonet-480.jpg 480w, images/products/sonet-640.jpg 640w, images/products/sonet-960.jpg 960w"
+                   sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                   width="480" height="480"
+                   alt="Набор из четырёх цветных текстовыделителей «Сонет»" loading="lazy">
+            </div>
+            <div class="dish__body">
+              <h3 class="dish__name"><a href="product.html">Текстовыделитель «Сонет», 4 цвета</a></h3>
+              <p class="dish__desc">Яркие чернила не просвечивают на обратной стороне, скошенный наконечник.</p>
+              <p class="dish__size">4 цвета</p>
+              <p class="dish__rating">★ 4.7 · 96 отзывов</p>
+              <div class="dish__price-row">
+                <p class="dish__price-old">320&nbsp;руб.</p>
+                <p class="dish__price">272&nbsp;руб.</p>
+              </div>
+              <div class="dish__actions">
+                <button class="button button--primary" type="button" data-add-product="Текстовыделитель «Сонет»" data-price="272">В корзину</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="dish" data-price="150" data-category="writing">
+            <div class="dish__media">
+              <img src="images/products/meridian-480.jpg"
+                   srcset="images/products/meridian-480.jpg 480w, images/products/meridian-640.jpg 640w, images/products/meridian-960.jpg 960w"
+                   sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                   width="480" height="480"
+                   alt="Чёрные графитовые карандаши «Меридиан» со шкалой твёрдости" loading="lazy">
+            </div>
+            <div class="dish__body">
+              <h3 class="dish__name">Карандаш графитовый HB «Меридиан»</h3>
+              <p class="dish__desc">Классический грифель HB, шестигранный корпус, легко точится.</p>
+              <p class="dish__size">упаковка 12&nbsp;шт</p>
+              <p class="dish__rating">★ 4.6 · 154 отзыва</p>
+              <div class="dish__price-row"><p class="dish__price">150&nbsp;руб.</p></div>
+              <div class="dish__actions">
+                <button class="button button--primary" type="button" data-add-product="Карандаш «Меридиан»" data-price="150">В корзину</button>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
+      <!-- Раздел: бумажная продукция -->
+      <section class="cat-section" id="paper" data-category="paper" aria-labelledby="paper-title">
+        <h2 class="cat-section__title" id="paper-title">Бумажная продукция <span class="cat-section__count">2 товара</span></h2>
+
+        <ul class="item-grid">
+
+          <li class="dish" data-price="240" data-category="paper">
+            <div class="dish__media">
+              <span class="badge badge--new">Новинка</span>
+              <img src="images/products/altair-480.jpg"
+                   srcset="images/products/altair-480.jpg 480w, images/products/altair-640.jpg 640w, images/products/altair-960.jpg 960w"
+                   sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                   width="480" height="600"
+                   alt="Блокнот в клетку A5 «Альтаир»" loading="lazy">
+            </div>
+            <div class="dish__body">
+              <h3 class="dish__name">Блокнот в клетку A5 «Альтаир»</h3>
+              <p class="dish__desc">96 листов, плотная обложка, прошитый корешок, открывается плоско.</p>
+              <p class="dish__size">A5 · 96 листов</p>
+              <p class="dish__rating">★ 4.8 · 124 отзыва</p>
+              <div class="dish__price-row"><p class="dish__price">240&nbsp;руб.</p></div>
+              <div class="dish__actions">
+                <button class="button button--primary" type="button" data-add-product="Блокнот «Альтаир»" data-price="240">В корзину</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="dish" data-price="420" data-category="paper">
+            <div class="dish__media">
+              <img src="images/products/a4-480.jpg"
+                   srcset="images/products/a4-480.jpg 480w, images/products/a4-640.jpg 640w, images/products/a4-960.jpg 960w"
+                   sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                   width="480" height="438"
+                   alt="Пачка офисной бумаги A4" loading="lazy">
+            </div>
+            <div class="dish__body">
+              <h3 class="dish__name">Бумага офисная A4, 80&nbsp;г/м²</h3>
+              <p class="dish__desc">Класс C, подходит для лазерных и струйных принтеров, не зажёвывается.</p>
+              <p class="dish__size">500 листов</p>
+              <p class="dish__rating">★ 4.9 · 512 отзывов</p>
+              <div class="dish__price-row"><p class="dish__price">420&nbsp;руб.</p></div>
+              <div class="dish__actions">
+                <button class="button button--primary" type="button" data-add-product="Бумага A4" data-price="420">В корзину</button>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
+      <!-- Раздел: папки и органайзеры -->
+      <section class="cat-section" id="organizers" data-category="organizers" aria-labelledby="organizers-title">
+        <h2 class="cat-section__title" id="organizers-title">Папки и органайзеры <span class="cat-section__count">1 товар</span></h2>
+
+        <ul class="item-grid">
+
+          <li class="dish" data-price="210" data-category="organizers">
+            <div class="dish__media">
+              <img src="images/products/foliant-480.jpg"
+                   srcset="images/products/foliant-480.jpg 480w, images/products/foliant-640.jpg 640w, images/products/foliant-960.jpg 960w"
+                   sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                   width="480" height="426"
+                   alt="Папка-регистратор «Фолиант» на белом фоне" loading="lazy">
+            </div>
+            <div class="dish__body">
+              <h3 class="dish__name">Папка-регистратор «Фолиант» 80&nbsp;мм</h3>
+              <p class="dish__desc">Прошитый картон, усиленное покрытие, держит до 500 листов.</p>
+              <p class="dish__size">80&nbsp;мм · A4</p>
+              <p class="dish__rating">★ 4.5 · 87 отзывов</p>
+              <div class="dish__price-row"><p class="dish__price">210&nbsp;руб.</p></div>
+              <p class="dish__status dish__status--no">Нет в наличии — поставка через 5 дней</p>
+              <div class="dish__actions">
+                <button class="button button--primary" type="button" data-add-product="Папка «Фолиант»" data-price="210" disabled>В корзину</button>
+                <a class="button button--secondary" href="order.html">Заказать поставку</a>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
+      <!-- Раздел: инструменты -->
+      <section class="cat-section" id="tools" data-category="tools" aria-labelledby="tools-title">
+        <h2 class="cat-section__title" id="tools-title">Инструменты <span class="cat-section__count">2 товара</span></h2>
+
+        <ul class="item-grid">
+
+          <li class="dish" data-price="290" data-category="tools">
+            <div class="dish__media">
+              <img src="images/products/rezchik-480.jpg"
+                   srcset="images/products/rezchik-480.jpg 480w, images/products/rezchik-640.jpg 640w, images/products/rezchik-960.jpg 960w"
+                   sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                   width="480" height="480"
+                   alt="Канцелярские ножницы «Резчик» с металлическими лезвиями" loading="lazy">
+            </div>
+            <div class="dish__body">
+              <h3 class="dish__name">Ножницы канцелярские «Резчик» 21&nbsp;см</h3>
+              <p class="dish__desc">Нержавеющие лезвия, прорезиненные ручки, режут до 8 листов.</p>
+              <p class="dish__size">21&nbsp;см</p>
+              <p class="dish__rating">★ 4.7 · 203 отзыва</p>
+              <div class="dish__price-row"><p class="dish__price">290&nbsp;руб.</p></div>
+              <div class="dish__actions">
+                <button class="button button--primary" type="button" data-add-product="Ножницы «Резчик»" data-price="290">В корзину</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="dish" data-price="350" data-category="tools">
+            <div class="dish__media">
+              <img src="images/products/press-480.jpg"
+                   srcset="images/products/press-480.jpg 480w, images/products/press-640.jpg 640w, images/products/press-960.jpg 960w"
+                   sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                   width="480" height="374"
+                   alt="Настольный степлер «Пресс» со скобами" loading="lazy">
+            </div>
+            <div class="dish__body">
+              <h3 class="dish__name">Степлер «Пресс» №10 + 1000 скоб</h3>
+              <p class="dish__desc">Металлический корпус, сшивает до 25 листов, скобы в комплекте.</p>
+              <p class="dish__size">№10 · 25 листов</p>
+              <p class="dish__rating">★ 4.6 · 168 отзывов</p>
+              <div class="dish__price-row"><p class="dish__price">350&nbsp;руб.</p></div>
+              <div class="dish__actions">
+                <button class="button button--primary" type="button" data-add-product="Степлер «Пресс»" data-price="350">В корзину</button>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h2>El Papel — магазин канцтоваров на Канцелярской, 8</h2>
+          <p class="site-footer__intro">
+            Ручки, блокноты, бумага и офисные инструменты с доставкой по Москве.
+            Заходите за покупками в зал магазина или оформляйте заявку онлайн —
+            менеджер перезвонит в течение часа.
+          </p>
+          <ul class="foot-facts">
+            <li>Москва, ул. Канцелярская, д. 8</li>
+            <li><a href="tel:+74953201515">+7 (495) 320-15-15</a></li>
+            <li><a href="mailto:hola@elpapel.ru">hola@elpapel.ru</a></li>
+          </ul>
+
+          <table class="week-table">
+            <caption>Часы работы по дням недели (московское время)</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Понедельник</th><td>9:00–20:00</td></tr>
+              <tr data-day="2"><th scope="row">Вторник</th><td>9:00–20:00</td></tr>
+              <tr data-day="3"><th scope="row">Среда</th><td>9:00–20:00</td></tr>
+              <tr data-day="4"><th scope="row">Четверг</th><td>9:00–20:00</td></tr>
+              <tr data-day="5"><th scope="row">Пятница</th><td>9:00–20:00</td></tr>
+              <tr data-day="6"><th scope="row">Суббота</th><td>10:00–18:00</td></tr>
+              <tr data-day="0" class="is-closed"><th scope="row">Воскресенье</th><td>Выходной</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <h3>Магазин</h3>
+          <ul>
+            <li><a href="catalog.html">Каталог товаров</a></li>
+            <li><a href="catalog.html#writing">Письменные принадлежности</a></li>
+            <li><a href="catalog.html#paper">Бумажная продукция</a></li>
+            <li><a href="catalog.html#organizers">Папки и органайзеры</a></li>
+            <li><a href="catalog.html#tools">Инструменты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Покупателям</h3>
+          <ul>
+            <li><a href="order.html">Оформить заявку</a></li>
+            <li><a href="index.html#features">Доставка и оплата</a></li>
+            <li><a href="index.html#reviews">Отзывы</a></li>
+            <li><a href="contacts.html">Контакты и схема проезда</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="site-footer__note">
+        Товары, цены и часы работы могут меняться — актуальную информацию уточняйте
+        по телефону или у менеджера при оформлении заявки.
+      </p>
+
+      <div class="foot-legal">
+        <p>© 2026 El Papel. Все права защищены.</p>
+        <ul>
+          <li><a href="#main">Наверх</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно быстрого заказа -->
+  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-dialog-title">
+    <div class="order-dialog__inner">
+      <button class="order-dialog__close" type="button" id="close-order-dialog" aria-label="Закрыть форму заказа">×</button>
+      <h2 class="order-dialog__title" id="order-dialog-title">Быстрый заказ</h2>
+      <form class="order-form" id="order-form" novalidate>
+        <input type="hidden" id="selected-product" name="selected-product" value="">
+        <div class="form-field">
+          <label for="order-name">Имя</label>
+          <input id="order-name" name="name" type="text" placeholder="Как к вам обращаться" minlength="2" autocomplete="given-name" required aria-describedby="order-name-error">
+          <span class="form-field__error" id="order-name-error">Введите имя (минимум 2 символа).</span>
+        </div>
+        <div class="form-field">
+          <label for="order-phone">Телефон</label>
+          <input id="order-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (900) 000-00-00" autocomplete="tel" required aria-describedby="order-phone-error">
+          <span class="form-field__error" id="order-phone-error">Введите телефон в формате +7 (900) 000-00-00.</span>
+        </div>
+        <div class="form-field">
+          <label for="order-comment">Комментарий</label>
+          <textarea id="order-comment" name="comment" rows="3" placeholder="Удобное время для звонка"></textarea>
+        </div>
+        <div class="form-field form-field--checkbox">
+          <label><input id="order-agreement" name="agreement" type="checkbox" required> Я согласен на обработку персональных данных</label>
+          <span class="form-field__error" id="order-agreement-error">Необходимо согласие на обработку данных.</span>
+        </div>
+        <div class="form-actions">
+          <button class="button button--secondary" type="button" id="close-order-dialog-2">Закрыть</button>
+          <button class="button button--primary" type="submit">Отправить заказ</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <p class="success-message" id="success-message" role="status" hidden>Спасибо! Заявка принята, мы перезвоним в течение часа.</p>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Наверх">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</body>
+</html>

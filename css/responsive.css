@@ -1,0 +1,80 @@
+/* ======================================================================
+   responsive.css — адаптивные стили (Mobile First, min-width)
+   Подключается ПОСЛЕ style.css.
+   Точки: 600 / 768 / 1024 / 1280
+   ====================================================================== */
+
+/* ===== Large phone — от 600px ===== */
+@media (min-width: 600px) {
+  .container { padding-inline: 1.5rem; }
+
+  .factgrid { grid-template-columns: repeat(2, 1fr); }
+  .item-grid { grid-template-columns: repeat(2, 1fr); }
+  .cat-cards { grid-template-columns: repeat(2, 1fr); }
+  .review-list { grid-template-columns: repeat(2, 1fr); }
+
+  .site-footer__grid { grid-template-columns: repeat(2, 1fr); }
+  .site-footer__cols { grid-template-columns: repeat(2, 1fr); }
+  .linkcols { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== Tablet — от 768px ===== */
+@media (min-width: 768px) {
+  :root { --topbar-h: 66px; }
+
+  /* навигация: горизонтальная в шапке, без оверлея */
+  .topnav {
+    position: static; transform: none;
+    padding: 0; border: none; box-shadow: none;
+    max-height: none; overflow: visible;
+    background: transparent;
+  }
+  .topnav__toggle { display: none; }
+  .topnav__list { flex-direction: row; align-items: center; gap: .1rem; }
+  .topnav__link { padding: .5rem .75rem; font-size: .97rem; }
+
+  .section { padding: 3.2rem 0; }
+
+  .welcome__grid { grid-template-columns: 1fr 1.15fr; gap: 2.2rem; }
+  .welcome__figure { order: -1; }
+
+  .location__grid { grid-template-columns: 1fr 1.2fr; gap: 2rem; align-items: stretch; }
+  .map-ph { min-height: 320px; }
+
+  .product-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2.2rem; }
+
+  .order-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .order-form--page { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 1.4rem; padding: 2rem; }
+  .order-form--page .form-field--full,
+  .order-form--page .form-field--checkbox,
+  .order-form--page .form-actions { grid-column: 1 / -1; }
+
+  .contacts-grid { grid-template-columns: 1fr 1.25fr; gap: 2rem; }
+
+  .site-footer__grid { grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+  .site-footer__cols { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ===== Desktop — от 1024px ===== */
+@media (min-width: 1024px) {
+  .factgrid { grid-template-columns: repeat(4, 1fr); }
+  .item-grid { grid-template-columns: repeat(3, 1fr); }
+  .cat-cards { grid-template-columns: repeat(4, 1fr); }
+  .review-list { grid-template-columns: repeat(3, 1fr); }
+  .linkcols { grid-template-columns: repeat(3, 1fr); }
+
+  /* на десктопе показываем широкую таблицу характеристик */
+  .product-specs .table-wrapper { display: block; }
+  .specs-cards { display: none; }
+}
+
+/* ===== Wide desktop — от 1280px ===== */
+@media (min-width: 1280px) {
+  .item-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ===== Узкие экраны: защита от горизонтального скролла ===== */
+@media (max-width: 359px) {
+  .overview__actions .button { width: 100%; }
+  .dish__actions { flex-direction: column; }
+}

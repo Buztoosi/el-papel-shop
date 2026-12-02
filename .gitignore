@@ -1,0 +1,11 @@
+# Editor/OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Node
+node_modules/
+.npm/
+
+# Temp
+*.tmp

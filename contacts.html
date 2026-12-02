@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакты магазина канцтоваров El Papel: адрес в Москве, телефон, почта, часы работы по дням недели и форма обратной связи.">
+  <meta name="theme-color" content="#A76C11">
+  <title>Контакты — El Papel</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700&family=Ysabeau+Office:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <div class="ribbon">
+    <div class="container ribbon__inner">
+      <span>Доставка по Москве от <strong>2000&nbsp;руб.</strong> — бесплатно</span>
+      <span>Самовывоз через <strong>30 минут</strong></span>
+      <span>Более <strong>3000 позиций</strong> на складе</span>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="index.html">El&nbsp;Papel</a>
+
+      <button class="topnav__toggle" type="button"
+              aria-expanded="false" aria-controls="primary-menu" aria-label="Открыть меню">
+        <span class="topnav__toggle-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="topnav" id="primary-menu" aria-label="Основная навигация">
+        <ul class="topnav__list">
+          <li class="topnav__item"><a class="topnav__link" href="index.html">Главная</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="catalog.html">Каталог</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="order.html">Заявка</a></li>
+          <li class="topnav__item"><a class="topnav__link topnav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="index.html#features">Доставка</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="index.html#reviews">Отзывы</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="index.html#about">О магазине</a></li>
+        </ul>
+      </nav>
+
+      <a class="cart-link" href="order.html" aria-label="Корзина, товаров: 0">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+        <span class="cart-link__count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+
+      <nav class="trail" aria-label="Вы здесь">
+        <ol class="trail__list">
+          <li class="trail__item"><a class="trail__link" href="index.html">Главная</a></li>
+          <li class="trail__item"><span class="trail__current" aria-current="page">Контакты</span></li>
+        </ol>
+      </nav>
+
+      <!-- Адрес и контакты (аналог section location) -->
+      <section class="vhead" aria-labelledby="contacts-title">
+        <p class="overview__eyebrow">Контакты · Москва, ул. Канцелярская, 8</p>
+        <h1 id="contacts-title">Контакты El Papel</h1>
+        <p class="order-intro">
+          Магазин и склад находятся в одном месте: заезжайте за канцтоварами в зал
+          или забирайте онлайн-заказ через 30 минут после оформления заявки.
+        </p>
+      </section>
+
+      <div class="contacts-grid">
+
+        <div class="contacts-card">
+          <h2>Адрес и телефоны</h2>
+          <dl>
+            <dt>Адрес магазина</dt>
+            <dd id="shop-address">Москва, ул. Канцелярская, д. 8, вход со двора</dd>
+            <dt>Телефон</dt>
+            <dd><a href="tel:+74953201515">+7 (495) 320-15-15</a></dd>
+            <dt>Почта</dt>
+            <dd><a href="mailto:hola@elpapel.ru">hola@elpapel.ru</a></dd>
+            <dt>Отдел оптовых заказов</dt>
+            <dd><a href="tel:+74953201520">+7 (495) 320-15-20</a> · <a href="mailto:opt@elpapel.ru">opt@elpapel.ru</a></dd>
+          </dl>
+          <div class="location__actions">
+            <button class="button button--secondary" type="button" data-copy-address="Москва, ул. Канцелярская, д. 8">Скопировать адрес</button>
+            <a class="button button--primary" href="order.html">Оформить заявку</a>
+          </div>
+        </div>
+
+        <div class="contacts-card">
+          <h2>Часы работы</h2>
+          <table class="week-table">
+            <caption>Часы работы по дням недели (московское время)</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Понедельник</th><td>9:00–20:00</td></tr>
+              <tr data-day="2"><th scope="row">Вторник</th><td>9:00–20:00</td></tr>
+              <tr data-day="3"><th scope="row">Среда</th><td>9:00–20:00</td></tr>
+              <tr data-day="4"><th scope="row">Четверг</th><td>9:00–20:00</td></tr>
+              <tr data-day="5"><th scope="row">Пятница</th><td>9:00–20:00</td></tr>
+              <tr data-day="6"><th scope="row">Суббота</th><td>10:00–18:00</td></tr>
+              <tr data-day="0" class="is-closed"><th scope="row">Воскресенье</th><td>Выходной</td></tr>
+            </tbody>
+          </table>
+          <p class="menu-status__note" style="margin-top:.8rem">
+            Онлайн-заявки принимаются круглосуточно; обрабатываем их в рабочие часы.
+          </p>
+        </div>
+
+        <div class="contacts-card">
+          <h2>Как добраться</h2>
+          <div class="map-ph" role="img" aria-label="Схема проезда: магазин находится на улице Канцелярской, 8, пять минут пешком от метро">
+            <div>
+              <div class="map-ph__pin" aria-hidden="true">📍</div>
+              <p>Карта загружается, когда этот блок появляется на экране. Пять минут пешком от метро, вход со двора, рядом платная парковка.</p>
+            </div>
+          </div>
+          <p class="menu-status__note" style="margin-top:.8rem">
+            Для курьеров и самовывоза: звонок на домофон «El Papel», склад на первом этаже.
+          </p>
+        </div>
+
+        <!-- Обратная связь -->
+        <div class="contacts-card" id="feedback">
+          <h2>Обратная связь</h2>
+          <p class="menu-status__note" style="margin-bottom:1rem">
+            Вопрос о товаре, доставке или возврате — напишите, ответим в рабочее время.
+          </p>
+          <form class="order-form" id="feedback-form" novalidate>
+            <div class="form-field">
+              <label for="fb-name">Имя <span aria-hidden="true">*</span></label>
+              <input id="fb-name" name="name" type="text" placeholder="Как к вам обращаться"
+                     minlength="2" autocomplete="given-name" required aria-describedby="fb-name-error">
+              <span class="form-field__error" id="fb-name-error">Введите имя (минимум 2 символа).</span>
+            </div>
+            <div class="form-field">
+              <label for="fb-email">E-mail <span aria-hidden="true">*</span></label>
+              <input id="fb-email" name="email" type="email" placeholder="example@mail.ru"
+                     autocomplete="email" required aria-describedby="fb-email-error">
+              <span class="form-field__error" id="fb-email-error">Введите адрес почты в формате name@example.ru.</span>
+            </div>
+            <div class="form-field">
+              <label for="fb-topic">Тема обращения</label>
+              <select id="fb-topic" name="topic">
+                <option value="product">Вопрос о товаре</option>
+                <option value="delivery">Доставка и самовывоз</option>
+                <option value="return">Возврат или обмен</option>
+                <option value="wholesale">Оптовый заказ</option>
+                <option value="other">Другое</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="fb-message">Сообщение <span aria-hidden="true">*</span></label>
+              <textarea id="fb-message" name="message" rows="4" minlength="10"
+                        placeholder="Опишите вопрос — так мы ответим быстрее" required
+                        aria-describedby="fb-message-error"></textarea>
+              <span class="form-field__error" id="fb-message-error">Опишите вопрос (минимум 10 символов).</span>
+            </div>
+            <div class="form-field form-field--checkbox">
+              <label><input id="fb-agreement" name="agreement" type="checkbox" required>
+                Я согласен на обработку персональных данных</label>
+              <span class="form-field__error" id="fb-agreement-error">Необходимо согласие на обработку данных.</span>
+            </div>
+            <div class="form-actions">
+              <button class="button button--primary" type="submit">Отправить сообщение</button>
+            </div>
+          </form>
+          <p class="success-message" id="success-message-feedback" role="status" hidden>
+            Сообщение отправлено! Ответим на указанную почту в рабочее время.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h2>El Papel — магазин канцтоваров на Канцелярской, 8</h2>
+          <p class="site-footer__intro">
+            Ручки, блокноты, бумага и офисные инструменты с доставкой по Москве.
+            Заходите за покупками в зал магазина или оформляйте заявку онлайн —
+            менеджер перезвонит в течение часа.
+          </p>
+          <ul class="foot-facts">
+            <li>Москва, ул. Канцелярская, д. 8</li>
+            <li><a href="tel:+74953201515">+7 (495) 320-15-15</a></li>
+            <li><a href="mailto:hola@elpapel.ru">hola@elpapel.ru</a></li>
+          </ul>
+
+          <table class="week-table">
+            <caption>Часы работы по дням недели (московское время)</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Понедельник</th><td>9:00–20:00</td></tr>
+              <tr data-day="2"><th scope="row">Вторник</th><td>9:00–20:00</td></tr>
+              <tr data-day="3"><th scope="row">Среда</th><td>9:00–20:00</td></tr>
+              <tr data-day="4"><th scope="row">Четверг</th><td>9:00–20:00</td></tr>
+              <tr data-day="5"><th scope="row">Пятница</th><td>9:00–20:00</td></tr>
+              <tr data-day="6"><th scope="row">Суббота</th><td>10:00–18:00</td></tr>
+              <tr data-day="0" class="is-closed"><th scope="row">Воскресенье</th><td>Выходной</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <h3>Магазин</h3>
+          <ul>
+            <li><a href="catalog.html">Каталог товаров</a></li>
+            <li><a href="catalog.html#writing">Письменные принадлежности</a></li>
+            <li><a href="catalog.html#paper">Бумажная продукция</a></li>
+            <li><a href="catalog.html#organizers">Папки и органайзеры</a></li>
+            <li><a href="catalog.html#tools">Инструменты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Покупателям</h3>
+          <ul>
+            <li><a href="order.html">Оформить заявку</a></li>
+            <li><a href="index.html#features">Доставка и оплата</a></li>
+            <li><a href="index.html#reviews">Отзывы</a></li>
+            <li><a href="contacts.html">Контакты и схема проезда</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="site-footer__note">
+        Товары, цены и часы работы могут меняться — актуальную информацию уточняйте
+        по телефону или у менеджера при оформлении заявки.
+      </p>
+
+      <div class="foot-legal">
+        <p>© 2026 El Papel. Все права защищены.</p>
+        <ul>
+          <li><a href="#main">Наверх</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Наверх">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</body>
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="El Papel — магазин канцелярских товаров в Москве: ручки, блокноты, карандаши, папки, бумага и офисные инструменты. Доставка на следующий день, самовывоз за 30 минут.">
+  <meta name="theme-color" content="#A76C11">
+  <title>El Papel — магазин канцелярских товаров в Москве</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700&family=Ysabeau+Office:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <!-- Ribbon: короткие условия магазина (аналог slb-ribbon) -->
+  <div class="ribbon">
+    <div class="container ribbon__inner">
+      <span>Доставка по Москве от <strong>2000&nbsp;руб.</strong> — бесплатно</span>
+      <span>Самовывоз через <strong>30 минут</strong></span>
+      <span>Более <strong>3000 позиций</strong> на складе</span>
+    </div>
+  </div>
+
+  <!-- Topbar: бренд + навигация (аналог slb-topbar) -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="index.html">El&nbsp;Papel</a>
+
+      <button class="topnav__toggle" type="button"
+              aria-expanded="false" aria-controls="primary-menu" aria-label="Открыть меню">
+        <span class="topnav__toggle-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="topnav" id="primary-menu" aria-label="Основная навигация">
+        <ul class="topnav__list">
+          <li class="topnav__item"><a class="topnav__link topnav__link--active" href="index.html" aria-current="page">Главная</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="catalog.html">Каталог</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="order.html">Заявка</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="contacts.html">Контакты</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="#features">Доставка</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="#reviews">Отзывы</a></li>
+          <li class="topnav__item"><a class="topnav__link" href="#about">О магазине</a></li>
+        </ul>
+      </nav>
+
+      <a class="cart-link" href="order.html" aria-label="Корзина, товаров: 0">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+        <span class="cart-link__count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Обзор: карточка магазина (аналог section #overview) -->
+    <section class="overview" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <p class="overview__eyebrow">Магазин канцелярских товаров · Москва</p>
+        <h1 class="overview__title" id="overview-title">El Papel — канцтовары для дома, офиса и школы</h1>
+
+        <nav class="trail" aria-label="Вы здесь">
+          <ol class="trail__list">
+            <li class="trail__item"><a class="trail__link" href="index.html">Главная</a></li>
+            <li class="trail__item"><span class="trail__current" aria-current="location">Канцтовары в Москве</span></li>
+          </ol>
+        </nav>
+
+        <ul class="overview__meta">
+          <li>Канцелярский магазин</li>
+          <li>Офисные товары</li>
+          <li>Школьные товары</li>
+          <li class="rating"><span class="rating__star" aria-hidden="true">★</span> 4.8 <span class="rating__count">(214 отзывов)</span></li>
+        </ul>
+
+        <p class="hours-line"><strong>Часы работы:</strong> Пн–Пт 9:00–20:00; Сб 10:00–18:00; Вс — выходной</p>
+
+        <div class="overview__actions">
+          <a class="button button--primary" href="catalog.html">Открыть каталог</a>
+          <a class="button button--secondary" href="order.html">Оформить заявку</a>
+          <a class="button button--secondary" href="tel:+74953201515">Позвонить</a>
+          <a class="button button--deep" href="#location">Как добраться</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Фотолента (аналог section photos) -->
+    <section class="photostrip" aria-labelledby="photos-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="photos-title">Фотографии товаров El Papel</h2>
+        <ul class="photostrip__list">
+          <li class="photostrip__item">
+            <button class="photostrip__btn" type="button" data-lightbox="0">
+              <img src="images/hero/hero-960.jpg" srcset="images/hero/hero-960.jpg 960w, images/hero/hero-1440.jpg 1440w" sizes="(max-width: 599px) 90vw, 300px" width="960" height="360" alt="Рабочий стол с ручками, блокнотами и канцелярскими мелочами" loading="lazy">
+            </button>
+          </li>
+          <li class="photostrip__item">
+            <button class="photostrip__btn" type="button" data-lightbox="1">
+              <img src="images/products/altair-480.jpg" srcset="images/products/altair-480.jpg 480w, images/products/altair-640.jpg 640w" sizes="(max-width: 599px) 90vw, 300px" width="480" height="600" alt="Блокнот в клетку A5 «Альтаир»" loading="lazy">
+            </button>
+          </li>
+          <li class="photostrip__item">
+            <button class="photostrip__btn" type="button" data-lightbox="2">
+              <img src="images/products/gelios-480.jpg" srcset="images/products/gelios-480.jpg 480w, images/products/gelios-640.jpg 640w" sizes="(max-width: 599px) 90vw, 300px" width="480" height="360" alt="Набор синих шариковых ручек «Гелиос»" loading="lazy">
+            </button>
+          </li>
+          <li class="photostrip__item">
+            <button class="photostrip__btn" type="button" data-lightbox="3">
+              <img src="images/products/sonet-480.jpg" srcset="images/products/sonet-480.jpg 480w, images/products/sonet-640.jpg 640w" sizes="(max-width: 599px) 90vw, 300px" width="480" height="480" alt="Набор цветных текстовыделителей «Сонет»" loading="lazy">
+            </button>
+          </li>
+          <li class="photostrip__item">
+            <button class="photostrip__btn" type="button" data-lightbox="4">
+              <img src="images/products/meridian-480.jpg" srcset="images/products/meridian-480.jpg 480w, images/products/meridian-640.jpg 640w" sizes="(max-width: 599px) 90vw, 300px" width="480" height="482" alt="Графитовые карандаши «Меридиан» на белом фоне" loading="lazy">
+            </button>
+          </li>
+          <li class="photostrip__item">
+            <button class="photostrip__btn" type="button" data-lightbox="5">
+              <img src="images/products/foliant-480.jpg" srcset="images/products/foliant-480.jpg 480w, images/products/foliant-640.jpg 640w" sizes="(max-width: 599px) 90vw, 300px" width="480" height="426" alt="Папка-регистратор «Фолиант»" loading="lazy">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Знакомство (аналог section welcome) -->
+    <section class="section section--paper" id="welcome" aria-labelledby="welcome-title">
+      <div class="container welcome__grid">
+        <figure class="welcome__figure">
+          <img src="images/hero/hero-960.jpg" srcset="images/hero/hero-960.jpg 960w, images/hero/hero-1440.jpg 1440w" sizes="(max-width: 767px) 100vw, 46vw" width="960" height="360" alt="Канцелярские товары разложены на рабочем столе" loading="lazy">
+        </figure>
+        <div class="welcome__text">
+          <span class="section__eyebrow">Первое знакомство</span>
+          <h2 id="welcome-title">A first look — но по-нашему: всё для письма и порядка</h2>
+          <p>
+            El Papel — магазин канцелярских товаров в центре Москвы. Мы собрали на одном
+            складе всё, чем пишут, рисуют и организуют рабочий день: от простого карандаша
+            до полных наборов для офиса и школы.
+          </p>
+          <p>
+            Каждый товар на полке проверен нами самими: ручки пишут до последнего миллилитра
+            чернил, бумага не зажёвывается в принтере, а папки держат архивы годами.
+          </p>
+          <ul class="welcome__points">
+            <li>Проверенные бренды и гарантия качества</li>
+            <li>Доставка на следующий день по Москве</li>
+            <li>Консультация по подбору товаров для офиса</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Что полезно знать (аналог section features) -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Из карточки магазина</span>
+          <h2 id="features-title">Что полезно знать перед заказом</h2>
+          <p class="section__lead">Восемь деталей о том, как мы работаем: доставка, оплата, ассортимент и сервис.</p>
+        </div>
+
+        <div class="factgrid">
+          <div class="factgroup">
+            <h3>Доставка</h3>
+            <ul class="factlist">
+              <li>Курьером по Москве — на следующий день</li>
+              <li>Самовывоз через 30 минут после заказа</li>
+              <li>Бесплатно при заказе от 2000&nbsp;руб.</li>
+            </ul>
+          </div>
+          <div class="factgroup">
+            <h3>Оплата</h3>
+            <ul class="factlist">
+              <li>Картой онлайн или при получении</li>
+              <li>Наличными курьеру</li>
+              <li>Счёт и закрывающие документы для юрлиц</li>
+            </ul>
+          </div>
+          <div class="factgroup">
+            <h3>Ассортимент</h3>
+            <ul class="factlist">
+              <li>Более 3000 позиций на складе</li>
+              <li>Новинки каждую неделю</li>
+              <li>Оптовые цены для офисов от 10&nbsp;шт</li>
+            </ul>
+          </div>
+          <div class="factgroup">
+            <h3>Сервис</h3>
+            <ul class="factlist">
+              <li>Онлайн-заказ круглосуточно</li>
+              <li>Подбор товаров под задачу</li>
+              <li>Возврат в течение 14 дней</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Из каталога (аналог menu-highlights) -->
+    <section class="section section--tint" id="catalog-highlights" aria-labelledby="highlights-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">В наличии</span>
+          <h2 id="highlights-title">Из каталога El Papel</h2>
+          <p class="section__lead">Несколько товаров из разных разделов — в произвольном порядке.</p>
+        </div>
+
+        <ul class="itemlines">
+          <li>
+            <span class="itemline__name">Блокнот в клетку A5 «Альтаир»</span>
+            <span class="itemline__size">96 листов</span>
+            <span class="itemline__dots" aria-hidden="true"></span>
+            <span class="itemline__price">240&nbsp;руб.</span>
+          </li>
+          <li>
+            <span class="itemline__name">Шариковая ручка «Гелиос» синяя</span>
+            <span class="itemline__size">упаковка 10&nbsp;шт</span>
+            <span class="itemline__dots" aria-hidden="true"></span>
+            <span class="itemline__price">180&nbsp;руб.</span>
+          </li>
+          <li>
+            <span class="itemline__name">Текстовыделитель «Сонет»</span>
+            <span class="itemline__size">4 цвета · −15%</span>
+            <span class="itemline__dots" aria-hidden="true"></span>
+            <span class="itemline__price">272&nbsp;руб.</span>
+          </li>
+          <li>
+            <span class="itemline__name">Карандаш графитовый HB «Меридиан»</span>
+            <span class="itemline__size">упаковка 12&nbsp;шт</span>
+            <span class="itemline__dots" aria-hidden="true"></span>
+            <span class="itemline__price">150&nbsp;руб.</span>
+          </li>
+          <li>
+            <span class="itemline__name">Бумага офисная A4, 80&nbsp;г/м²</span>
+            <span class="itemline__size">500 листов</span>
+            <span class="itemline__dots" aria-hidden="true"></span>
+            <span class="itemline__price">420&nbsp;руб.</span>
+          </li>
+        </ul>
+
+        <a class="button button--primary" href="catalog.html">Открыть каталог</a>
+        <p class="highlights__meta">8 товаров в 4 разделах · с ценами · доставка по Москве.</p>
+      </div>
+    </section>
+
+    <!-- Отзывы (аналог section reviews) -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Гостевые заметки — теперь покупательские</span>
+          <h2 id="reviews-title">Что говорят покупатели El Papel</h2>
+          <p class="section__lead">Средняя оценка 4.8 — по 214 отзывам покупателей за последний год.</p>
+        </div>
+
+        <ul class="review-list">
+          <li class="review-card">
+            <blockquote class="review-card__quote">Заказывал канцелярию для офиса на 30 человек — привезли на следующий день, всё как в каталоге. Теперь заказываем ежемесячно.</blockquote>
+            <p class="review-card__meta"><span class="review-card__stars" aria-hidden="true">★★★★★</span> <span>Андрей, офис-менеджер</span></p>
+          </li>
+          <li class="review-card">
+            <blockquote class="review-card__quote">Собрали ребёнку набор к школе за десять минут — менеджер подсказал, какие ручки не текут. Удобно, что есть самовывоз.</blockquote>
+            <p class="review-card__meta"><span class="review-card__stars" aria-hidden="true">★★★★★</span> <span>Мария, покупатель с 2023 года</span></p>
+          </li>
+          <li class="review-card">
+            <blockquote class="review-card__quote">Бумага A4 отличная, принтер не зажёвывает. Приятно, что цены не меняются при опте — как обещали.</blockquote>
+            <p class="review-card__meta"><span class="review-card__stars" aria-hidden="true">★★★★☆</span> <span>Ольга, бухгалтер</span></p>
+          </li>
+        </ul>
+
+        <p class="reviews__note">Отзывы приведены так, как их оставили покупатели в карточке магазина.</p>
+      </div>
+    </section>
+
+    <!-- Как найти (аналог section location) -->
+    <section class="section section--paper" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Адрес и самовывоз</span>
+          <h2 id="location-title">Как найти El Papel</h2>
+        </div>
+
+        <div class="location__grid">
+          <div class="location__info">
+            <dl>
+              <dt>Адрес магазина</dt>
+              <dd id="shop-address">Москва, ул. Канцелярская, д.&nbsp;8, вход со двора</dd>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+74953201515">+7 (495) 320-15-15</a></dd>
+              <dt>Электронная почта</dt>
+              <dd><a href="mailto:hola@elpapel.ru">hola@elpapel.ru</a></dd>
+              <dt>Сегодня</dt>
+              <dd id="hours-today">Пн–Пт 9:00–20:00 · Сб 10:00–18:00 · Вс — выходной</dd>
+            </dl>
+            <div class="location__actions">
+              <button class="button button--secondary" type="button" data-copy-address="Москва, ул. Канцелярская, д. 8">Скопировать адрес</button>
+              <a class="button button--primary" href="contacts.html">Все контакты</a>
+            </div>
+          </div>
+          <div class="map-ph" role="img" aria-label="Схема проезда: магазин находится на улице Канцелярской, 8, пять минут от метро">
+            <div>
+              <div class="map-ph__pin" aria-hidden="true">📍</div>
+              <p>Карта загружается, когда этот блок появляется на экране. Пока — пять минут пешком от метро, вход со двора.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Профиль магазина (аналог section about) -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about__text">
+        <div class="section__head">
+          <span class="section__eyebrow">Профиль</span>
+          <h2 id="about-title">Профиль магазина El Papel</h2>
+        </div>
+        <p>
+          El Papel начинался в 2018 году как небольшой склад канцтоваров для двух офисов
+          на Канцелярской улице. Сегодня это магазин с ассортиментом более 3000 позиций:
+          письменные принадлежности, бумажная продукция, папки и органайзеры, офисные
+          инструменты и товары для школы.
+        </p>
+        <p>
+          Сильнее всего в El Papel ценят предсказуемость: цены не меняются в течение
+          месяца, товар на сайте означает товар на складе, а менеджер перезванивает
+          в течение часа после заявки. Постоянные покупатели получают фиксированные
+          оптовые цены без «специальных предложений».
+        </p>
+        <p>
+          Если чего-то нет в наличии, мы честно пишем срок поставки на карточке товара
+          и не подменяем позицию аналогом без согласования. Часть ассортимента можно
+          потрогать в зале магазина — заходите за блокнотами и бумагой без заказа.
+        </p>
+      </div>
+    </section>
+
+    <!-- Разделы каталога (аналог section similar) -->
+    <section class="section section--paper" id="catalog-sections" aria-labelledby="cats-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Если нужен конкретный товар</span>
+          <h2 id="cats-title">Разделы каталога El Papel</h2>
+          <p class="section__lead">Четыре раздела: письменные принадлежности, бумага, папки и инструменты.</p>
+        </div>
+
+        <ul class="cat-cards">
+          <li class="cat-card">
+            <h3><a href="catalog.html#writing">Письменные принадлежности</a></h3>
+            <p>Ручки, карандаши, текстовыделители и маркеры.</p>
+            <span class="cat-card__more">3 товара →</span>
+          </li>
+          <li class="cat-card">
+            <h3><a href="catalog.html#paper">Бумажная продукция</a></h3>
+            <p>Бумага A4, блокноты и тетради на каждый день.</p>
+            <span class="cat-card__more">2 товара →</span>
+          </li>
+          <li class="cat-card">
+            <h3><a href="catalog.html#organizers">Папки и органайзеры</a></h3>
+            <p>Регистраторы, папки на кольцах и скоросшиватели.</p>
+            <span class="cat-card__more">1 товар →</span>
+          </li>
+          <li class="cat-card">
+            <h3><a href="catalog.html#tools">Инструменты</a></h3>
+            <p>Ножницы, степлеры и канцелярские ножи.</p>
+            <span class="cat-card__more">2 товара →</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Подборки ссылок (аналог section explore) -->
+    <section class="section" id="explore" aria-labelledby="explore-title">
+      <div class="container linkcols">
+        <div class="linkcols__group">
+          <h3>Разделы каталога</h3>
+          <ul>
+            <li><a href="catalog.html#writing">Письменные принадлежности в El Papel</a></li>
+            <li><a href="catalog.html#paper">Бумажная продукция в El Papel</a></li>
+            <li><a href="catalog.html#organizers">Папки и органайзеры в El Papel</a></li>
+            <li><a href="catalog.html#tools">Инструменты в El Papel</a></li>
+          </ul>
+        </div>
+        <div class="linkcols__group">
+          <h3>Покупателям</h3>
+          <ul>
+            <li><a href="order.html">Оформить заявку на товар</a></li>
+            <li><a href="contacts.html">Адрес, телефон и часы работы</a></li>
+            <li><a href="#reviews">Отзывы покупателей</a></li>
+            <li><a href="#features">Доставка и оплата</a></li>
+          </ul>
+        </div>
+        <div class="linkcols__group">
+          <h3>О магазине</h3>
+          <ul>
+            <li><a href="#about">Профиль El Papel</a></li>
+            <li><a href="#welcome">Первое знакомство</a></li>
+            <li><a href="#location">Как добраться</a></li>
+            <li><a href="#catalog-highlights">Товары недели</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Проверка JavaScript (занятие №15) -->
+    <section class="section section--paper" aria-labelledby="js-check-title">
+      <div class="container">
+        <div class="js-check" id="js-check">
+          <h2 id="js-check-title">Проверка JavaScript</h2>
+          <p class="js-message" aria-live="polite">JavaScript пока не выполнился. Если вы видите этот текст, включите JavaScript в браузере.</p>
+          <pre class="product-output" aria-label="Результат работы функций над объектом товара"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал (аналог footer contact) -->
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h2 id="footer-title">El Papel — магазин канцтоваров на Канцелярской, 8</h2>
+          <p class="site-footer__intro">
+            Ручки, блокноты, бумага и офисные инструменты с доставкой по Москве.
+            Заходите за покупками в зал магазина или оформляйте заявку онлайн —
+            менеджер перезвонит в течение часа.
+          </p>
+          <ul class="foot-facts">
+            <li><span class="visually-hidden">Адрес:</span> Москва, ул. Канцелярская, д. 8</li>
+            <li><span class="visually-hidden">Телефон:</span> <a href="tel:+74953201515">+7 (495) 320-15-15</a></li>
+            <li><span class="visually-hidden">Почта:</span> <a href="mailto:hola@elpapel.ru">hola@elpapel.ru</a></li>
+          </ul>
+
+          <table class="week-table">
+            <caption>Часы работы по дням недели (московское время)</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Понедельник</th><td>9:00–20:00</td></tr>
+              <tr data-day="2"><th scope="row">Вторник</th><td>9:00–20:00</td></tr>
+              <tr data-day="3"><th scope="row">Среда</th><td>9:00–20:00</td></tr>
+              <tr data-day="4"><th scope="row">Четверг</th><td>9:00–20:00</td></tr>
+              <tr data-day="5"><th scope="row">Пятница</th><td>9:00–20:00</td></tr>
+              <tr data-day="6"><th scope="row">Суббота</th><td>10:00–18:00</td></tr>
+              <tr data-day="0" class="is-closed"><th scope="row">Воскресенье</th><td>Выходной</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <h3>Магазин</h3>
+          <ul>
+            <li><a href="catalog.html">Каталог товаров</a></li>
+            <li><a href="catalog.html#writing">Письменные принадлежности</a></li>
+            <li><a href="catalog.html#paper">Бумажная продукция</a></li>
+            <li><a href="catalog.html#organizers">Папки и органайзеры</a></li>
+            <li><a href="catalog.html#tools">Инструменты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Покупателям</h3>
+          <ul>
+            <li><a href="order.html">Оформить заявку</a></li>
+            <li><a href="#features">Доставка и оплата</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="contacts.html">Контакты и схема проезда</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="site-footer__note">
+        Товары, цены и часы работы могут меняться — актуальную информацию уточняйте
+        по телефону или у менеджера при оформлении заявки.
+      </p>
+
+      <div class="foot-legal">
+        <p>© 2026 El Papel. Все права защищены.</p>
+        <ul>
+          <li><a href="#overview">Наверх</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Лайтбокс для фотографий (аналог dialog photo-lightbox) -->
+  <dialog class="lightbox" id="photo-lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__inner">
+      <button class="lightbox__close" type="button" id="close-lightbox" aria-label="Закрыть просмотр">×</button>
+      <h2 class="visually-hidden" id="lightbox-title">Просмотр фотографии</h2>
+      <img class="lightbox__img" id="lightbox-img" src="" alt="">
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+      <div class="lightbox__nav">
+        <button class="button button--secondary" type="button" id="lightbox-prev">← Предыдущее</button>
+        <button class="button button--secondary" type="button" id="lightbox-next">Следующее →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Модальное окно быстрого заказа -->
+  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-dialog-title">
+    <div class="order-dialog__inner">
+      <button class="order-dialog__close" type="button" id="close-order-dialog" aria-label="Закрыть форму заказа">×</button>
+      <h2 class="order-dialog__title" id="order-dialog-title">Быстрый заказ</h2>
+      <form class="order-form" id="order-form" novalidate>
+        <input type="hidden" id="selected-product" name="selected-product" value="">
+        <div class="form-field">
+          <label for="order-name">Имя</label>
+          <input id="order-name" name="name" type="text" placeholder="Как к вам обращаться" minlength="2" autocomplete="given-name" required aria-describedby="order-name-error">
+          <span class="form-field__error" id="order-name-error">Введите имя (минимум 2 символа).</span>
+        </div>
+        <div class="form-field">
+          <label for="order-phone">Телефон</label>
+          <input id="order-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (900) 000-00-00" autocomplete="tel" required aria-describedby="order-phone-error">
+          <span class="form-field__error" id="order-phone-error">Введите телефон в формате +7 (900) 000-00-00.</span>
+        </div>
+        <div class="form-field">
+          <label for="order-comment">Комментарий</label>
+          <textarea id="order-comment" name="comment" rows="3" placeholder="Удобное время для звонка"></textarea>
+        </div>
+        <div class="form-field form-field--checkbox">
+          <label><input id="order-agreement" name="agreement" type="checkbox" required> Я согласен на обработку персональных данных</label>
+          <span class="form-field__error" id="order-agreement-error">Необходимо согласие на обработку данных.</span>
+        </div>
+        <div class="form-actions">
+          <button class="button button--secondary" type="button" id="close-order-dialog-2">Закрыть</button>
+          <button class="button button--primary" type="submit">Отправить заказ</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <p class="success-message" id="success-message" role="status" hidden>Спасибо! Заявка принята, мы перезвоним в течение часа.</p>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Наверх">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</body>
+</html>
